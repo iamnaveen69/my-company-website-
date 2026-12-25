@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#10100f" />
+  <meta name="description" content="Hydra Click is a visual production partner for real estate, corporate brands and events. Photography, films and content production, managed end to end." />
+  <title>Hydra Click | Visual Production, Managed.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#10100f;--panel:#171715;--panel2:#1d1d1a;--ink:#f4f1e9;--muted:#aaa79d;--gold:#c9a96e;--line:rgba(244,241,233,.12);--max:1180px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}
+    .wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.eyebrow{color:var(--gold);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700}.serif{font-family:"Manrope",sans-serif}
+    header{position:sticky;top:0;z-index:10;background:rgba(16,16,15,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:.13em;font-size:1.05rem}.brand span{color:var(--gold)}.links{display:flex;gap:30px;color:#d0cdc4;font-size:.88rem}.links a:hover{color:var(--gold)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border:1px solid var(--gold);color:var(--ink);font-size:.82rem;letter-spacing:.04em;transition:.2s}.nav-cta:hover,.btn:hover{background:var(--gold);color:#171510}.menu{display:none;background:none;color:var(--ink);border:0;font-size:1.5rem}
+    .hero{padding:112px 0 90px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:540px;height:540px;border:1px solid rgba(201,169,110,.12);border-radius:50%;right:-190px;top:10px;box-shadow:0 0 0 65px rgba(201,169,110,.025),0 0 0 130px rgba(201,169,110,.018);pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center;position:relative;z-index:1}.hero h1{font:600 clamp(3rem,7vw,6.2rem)/1.02 Manrope,sans-serif;letter-spacing:-.065em;margin:20px 0 24px;max-width:780px}.hero h1 em{font-style:normal;color:var(--gold)}.hero p{color:var(--muted);max-width:570px;font-size:1.06rem}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn.primary{background:var(--gold);color:#171510}.btn.secondary{border-color:var(--line)}.hero-note{border-left:1px solid var(--gold);padding:24px 0 24px 28px;max-width:340px;margin-left:auto}.hero-note strong{display:block;font:600 1.45rem Manrope,sans-serif;margin:10px 0}.hero-note p{font-size:.9rem}
+    .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:19px 0;color:#c6c1b6;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase}.strip .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    section{padding:94px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}.section-head h2{font:600 clamp(2rem,4vw,3.3rem)/1.1 Manrope,sans-serif;letter-spacing:-.05em;margin:10px 0 0}.section-head p{color:var(--muted);max-width:440px;margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--panel);border:1px solid var(--line);padding:28px;min-height:245px;position:relative;overflow:hidden}.card:after{content:"";position:absolute;width:120px;height:120px;border:1px solid rgba(201,169,110,.16);border-radius:50%;right:-55px;bottom:-60px}.num{color:var(--gold);font-size:.75rem;letter-spacing:.15em}.card h3{font:600 1.35rem Manrope,sans-serif;margin:34px 0 10px}.card p{color:var(--muted);font-size:.9rem;margin:0}
+    .approach{background:#151512;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.step{border-top:1px solid var(--gold);padding-top:18px}.step b{font:600 1.05rem Manrope,sans-serif}.step p{color:var(--muted);font-size:.88rem}
+    .why-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}.why-copy h2{font:600 clamp(2.1rem,4vw,3.5rem)/1.08 Manrope,sans-serif;letter-spacing:-.055em;margin:14px 0}.why-copy p{color:var(--muted)}.features{display:grid;grid-template-columns:1fr 1fr;gap:12px}.feature{padding:22px;background:var(--panel);border:1px solid var(--line)}.feature h3{font:600 1rem Manrope,sans-serif;margin:0 0 8px}.feature p{color:var(--muted);font-size:.86rem;margin:0}
+    .portfolio{background:#151512}.portfolio-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:14px}.work{min-height:270px;padding:22px;display:flex;flex-direction:column;justify-content:end;background:linear-gradient(145deg,#282720,#141412);border:1px solid var(--line);position:relative;overflow:hidden}.work:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 25%,rgba(201,169,110,.18),transparent 38%)}.work>*{position:relative}.work small{color:var(--gold);letter-spacing:.16em;text-transform:uppercase}.work h3{font:600 1.35rem Manrope,sans-serif;margin:8px 0 0}.portfolio-note{font-size:.8rem;color:var(--muted);margin-top:15px}
+    .contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px}.contact h2{font:600 clamp(2.2rem,4vw,3.6rem)/1.08 Manrope,sans-serif;letter-spacing:-.05em;margin:12px 0}.contact p{color:var(--muted)}.contact-list{margin-top:28px;color:#d6d1c5;font-size:.9rem}.form{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form input,.form select,.form textarea{width:100%;background:var(--panel);border:1px solid var(--line);padding:15px;color:var(--ink);outline:none}.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--gold)}.form textarea{grid-column:1/-1;min-height:125px;resize:vertical}.form button{grid-column:1/-1;cursor:pointer;background:var(--gold);color:#171510;border:0;padding:16px;font-weight:700}.full{grid-column:1/-1}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.8rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:var(--ink);letter-spacing:.12em}
+    @media(max-width:800px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#151512;padding:22px 24px;flex-direction:column;gap:18px;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{padding:80px 0 65px}.hero-grid,.why-grid,.contact{grid-template-columns:1fr}.hero-note{margin:20px 0 0}.services{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.portfolio-grid{grid-template-columns:1fr 1fr}.portfolio-grid .work:first-child{grid-column:1/-1}.section-head{display:block}.section-head p{margin-top:18px}}
+    @media(max-width:520px){.wrap{width:min(100% - 34px,var(--max))}.services,.steps,.features,.portfolio-grid,.form{grid-template-columns:1fr}.portfolio-grid .work:first-child{grid-column:auto}.hero h1{font-size:3.25rem}.form textarea,.form button{grid-column:auto}section{padding:70px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">HYDRA <span>CLICK</span></a>
+  <nav class="links" id="navLinks"><a href="#services">Services</a><a href="#approach">Our Approach</a><a href="#about">Why Hydra</a><a href="#work">Work Types</a><a href="#contact">Contact</a></nav>
+  <a class="nav-cta" href="#contact">Discuss a Project ↗</a><button class="menu" id="menuBtn" aria-label="Toggle menu">☰</button>
+</div></header>
+<main id="home">
+  <section class="hero"><div class="wrap hero-grid">
+    <div><div class="eyebrow">Photography · Films · Content</div><h1>Visual stories.<br><em>Professionally</em><br>produced.</h1>
+      <p>Hydra Click is a visual production partner for businesses. We plan, coordinate and deliver photography and video projects through a managed network of creative professionals.</p>
+      <div class="actions"><a class="btn primary" href="#contact">Start a conversation ↗</a><a class="btn secondary" href="#services">Explore services</a></div>
+    </div>
+    <div class="hero-note"><div class="eyebrow">One production partner</div><strong>From brief to final delivery.</strong><p>One point of contact. A coordinated creative team. Consistent production standards across every assignment.</p></div>
+  </div></section>
+  <div class="strip"><div class="wrap"><span>Real Estate</span><span>Corporate</span><span>Events</span><span>Brands & Industry</span><span>Managed Production</span></div></div>
+  <section id="services"><div class="wrap"><div class="section-head"><div><div class="eyebrow">What we do</div><h2>Production, handled<br>with precision.</h2></div><p>Flexible visual production support for teams that need dependable execution, clear communication and a consistent standard of delivery.</p></div>
+    <div class="services">
+      <article class="card"><span class="num">01 / REAL ESTATE</span><h3>Property Photography & Films</h3><p>Property showcases, site progress, walkthrough videos, project launches and architectural visuals.</p></article>
+      <article class="card"><span class="num">02 / CORPORATE</span><h3>Corporate Visuals</h3><p>Office environments, team portraits, company culture, leadership sessions and brand communication.</p></article>
+      <article class="card"><span class="num">03 / EVENTS</span><h3>Event Coverage</h3><p>Conferences, exhibitions, annual functions, launches, business gatherings and event recap films.</p></article>
+      <article class="card"><span class="num">04 / INDUSTRY</span><h3>Industrial & Product</h3><p>Factory floors, processes, products, facilities and visual assets for business communication.</p></article>
+      <article class="card"><span class="num">05 / VIDEO</span><h3>Films & Promotional Content</h3><p>Brand films, short-form videos, interviews, testimonials and campaign content.</p></article>
+      <article class="card"><span class="num">06 / PRODUCTION</span><h3>Ongoing Shoot Management</h3><p>Recurring shoot schedules, crew coordination, production planning and delivery management.</p></article>
+    </div>
+  </div></section>
+  <section class="approach" id="approach"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Our approach</div><h2>A clear process.<br>Reliable execution.</h2></div><p>We coordinate the moving parts so your team can focus on the business, not the logistics of every shoot.</p></div>
+    <div class="steps">
+      <div class="step"><span class="num">STEP 01</span><p><b>Understand the brief</b></p><p>We align on objectives, locations, timelines, deliverables and production requirements.</p></div>
+      <div class="step"><span class="num">STEP 02</span><p><b>Plan the production</b></p><p>We schedule the assignment and coordinate suitable creative professionals.</p></div>
+      <div class="step"><span class="num">STEP 03</span><p><b>Execute & review</b></p><p>We manage shoot coordination and review deliverables against the agreed brief.</p></div>
+      <div class="step"><span class="num">STEP 04</span><p><b>Deliver & support</b></p><p>Final assets are organised and delivered in the agreed formats and timelines.</p></div>
+    </div>
+  </div></section>
+  <section id="about"><div class="wrap why-grid">
+    <div class="why-copy"><div class="eyebrow">Why Hydra Click</div><h2>Creative talent.<br>One accountable partner.</h2><p>Hydra Click brings production planning, crew coordination and delivery management together under one roof. Our model is designed to support both one-time assignments and ongoing business requirements.</p></div>
+    <div class="features">
+      <div class="feature"><h3>Single point of contact</h3><p>Clear communication from planning through delivery.</p></div>
+      <div class="feature"><h3>Flexible crew network</h3><p>Creative professionals coordinated around project needs.</p></div>
+      <div class="feature"><h3>Defined deliverables</h3><p>Scope, formats and timelines agreed before production.</p></div>
+      <div class="feature"><h3>Quality review</h3><p>Deliverables checked against the agreed brief and standards.</p></div>
+    </div>
+  </div></section>
+  <section class="portfolio" id="work"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Production categories</div><h2>Made for business<br>environments.</h2></div><p>Explore the types of assignments Hydra Click is structured to coordinate. Replace these panels with approved project photographs as your portfolio grows.</p></div>
+    <div class="portfolio-grid">
+      <div class="work"><small>Real Estate</small><h3>Spaces that speak for themselves.</h3></div>
+      <div class="work"><small>Corporate</small><h3>People, culture & purpose.</h3></div>
+      <div class="work"><small>Events</small><h3>Every moment, thoughtfully covered.</h3></div>
+    </div><p class="portfolio-note">Portfolio note: Do not display client logos, project images or testimonials without permission.</p>
+  </div></section>
+  <section id="contact"><div class="wrap contact">
+    <div><div class="eyebrow">Let’s plan your next production</div><h2>Tell us what<br>you need captured.</h2><p>Share a few details about your project. Our team will get in touch to understand the brief and discuss the right production plan.</p><div class="contact-list"><div>✦ Photography · Films · Content</div><div>✦ Project-based and recurring requirements</div><div>✦ Corporate and business enquiries</div></div></div>
+    <form class="form" id="contactForm">
+      <input name="name" placeholder="Your name" required />
+      <input name="company" placeholder="Company name" />
+      <input name="email" type="email" placeholder="Work email" required />
+      <input name="phone" type="tel" placeholder="Phone / WhatsApp" />
+      <select name="service" required><option value="">Select a service</option><option>Real Estate</option><option>Corporate</option><option>Events</option><option>Industrial / Product</option><option>Films & Promotional Content</option><option>Ongoing Production Contract</option></select>
+      <input name="location" placeholder="City / Location" />
+      <textarea name="message" placeholder="Tell us about your project, dates and expected deliverables..." required></textarea>
+      <button type="submit">Send enquiry via WhatsApp ↗</button>
+    </form>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><strong>HYDRA CLICK</strong><span>Photography · Films · Content</span><span>© <span id="year"></span> Hydra Click. All rights reserved.</span></div></footer>
+<script>
+  // IMPORTANT: Replace this with Hydra Click's official WhatsApp number, including country code, without + or spaces.
+  const WHATSAPP_NUMBER = "91XXXXXXXXXX";
+  document.getElementById("year").textContent = new Date().getFullYear();
+  document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("navLinks").classList.toggle("open"));
+  document.querySelectorAll("#navLinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navLinks").classList.remove("open")));
+  document.getElementById("contactForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    if(WHATSAPP_NUMBER.includes("X")){alert("Please add Hydra Click's WhatsApp number in the code first.");return;}
+    const d=new FormData(this);
+    const msg = `Hydra Click website enquiry\nName: ${d.get("name")}\nCompany: ${d.get("company")}\nEmail: ${d.get("email")}\nPhone: ${d.get("phone")}\nService: ${d.get("service")}\nLocation: ${d.get("location")}\nProject details: ${d.get("message")}`;
+    window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank");
+  });
+</script>
+</body>
+</html>
